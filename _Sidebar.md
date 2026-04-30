@@ -1,14 +1,20 @@
+### Модуль 1: Введение и установка
+
+* Установка
+* Подключение
+
+
+ 
 
 
 
-<details open> 
-<summary> Работа с таблицей </summary> 
+### Модуль 2: Модуль 2: SQL основы
 
-* [```CREATE```](https://github.com/uniqcle/PostgreSQL/wiki/Создание-таблицы), [```INSERT INTO```](https://github.com/uniqcle/PostgreSQL/wiki/Добавление-записей)
+✅ 2.1.  [**Создание БД и таблиц**](https://github.com/uniqcle/PostgreSQL/wiki/Создание-таблицы),
 
-</details>
+✅ 2.2 **CRUD операции** 
 
-<details open> 
-<summary> Выборка данных </summary> 
+* [```INSERT INTO```](https://github.com/uniqcle/PostgreSQL/wiki/Добавление-записей)
+
 
 </details>
