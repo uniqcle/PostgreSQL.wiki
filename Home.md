@@ -26,7 +26,7 @@ TRUNCATE users RESTART IDENTITY;
 ALTER TABLE orders ADD CONSTRAINT fk_user 
 FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE;
 ```
-``` 
+```js
 // CRUD операции
 // Insert
 INSERT INTO users (name, email) VALUES ('Иван', 'ivan@mail.com');
