@@ -2,11 +2,11 @@
 ### Модуль 1: SQL основы  
 
 <details>
-<summary> Модуль 1: Подключение и установка </summary>
+<summary> Модуль 1.1 : Подключение и установка </summary>
 
 * Установка на сервер, Docker
 * Подключение
-*  1.1 [**Создание БД и таблиц**](https://github.com/uniqcle/PostgreSQL/wiki/Создание-таблицы),
+*  [**Создание БД и таблиц**](https://github.com/uniqcle/PostgreSQL/wiki/Создание-таблицы),
 
 </details>
 
