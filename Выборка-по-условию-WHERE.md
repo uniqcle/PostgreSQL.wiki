@@ -22,10 +22,10 @@ WHERE NOT (age < 18 OR country = 'RU')
 **Приоритет**: ```NOT``` → ```AND``` → ```OR```. Всегда используйте скобки для явного порядка:
 
 ```js
--- ❌ Может отфильтровать не то, что ожидаете
+// ❌ Может отфильтровать не то, что ожидаете
 WHERE role = 'admin' OR role = 'manager' AND active = true
 
--- ✅ Явно
+// ✅ Явно
 WHERE (role = 'admin' OR role = 'manager') AND active = true
 ```
 
