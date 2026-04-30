@@ -16,7 +16,7 @@
 * **Вставка** [```INSERT INTO```](https://github.com/uniqcle/PostgreSQL/wiki/Добавление-записей)
 * **Выборка** 
   * [```SELECT```](https://github.com/uniqcle/PostgreSQL/wiki/Выборка-Select), [алиасы](https://github.com/uniqcle/PostgreSQL/wiki/Алиас), [вычисляемые столбцы](https://github.com/uniqcle/PostgreSQL/wiki/Вычисляемые-столбцы)
-  * [```WHERE```]()
+  * [```WHERE```](https://github.com/uniqcle/PostgreSQL/wiki/Выборка-по-условию-WHERE)
 * **Обновление** 
 * **Удаление**
 
