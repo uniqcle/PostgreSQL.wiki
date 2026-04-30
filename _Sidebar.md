@@ -1,15 +1,14 @@
+
+### Модуль 1: SQL основы  
+
 <details>
 <summary> Модуль 1: Подключение и установка </summary>
 
 * Установка на сервер, Docker
 * Подключение
+*  2.1 [**Создание БД и таблиц**](https://github.com/uniqcle/PostgreSQL/wiki/Создание-таблицы),
 
 </details>
-
-
-### Модуль 2: SQL основы  
-
-*  2.1 [**Создание БД и таблиц**](https://github.com/uniqcle/PostgreSQL/wiki/Создание-таблицы),
 
 <details open>
 <summary> 2.2 CRUD операции</summary>
@@ -37,7 +36,7 @@
 
 </details>
 
-### Модуль 3: Продвинутый SQL
+### Модуль 2: Продвинутый SQL
 
 <details open>
 <summary> 3.1. JOIN, GROUP BY, оконные функции </summary>
@@ -56,7 +55,7 @@
 </details>
 
 
-### Модуль 4: Программирование на сервере
+### Модуль 3: Программирование на сервере
 
 <details open>
 <summary> 4.1. Функции (PL/pgSQL) </summary>
@@ -80,7 +79,7 @@
 
 </details>
 
-### Модуль 5: Администрирование
+### Модуль 4: Администрирование
 
 <details open>
 <summary> 5.1. Пользователи и роли </summary>
@@ -104,7 +103,7 @@
 
 </details>
 
-### Модуль 6: Производительность и расширения
+### Модуль 5: Производительность и расширения
 
 <details open>
 <summary> 6.1. Анализ запросов (EXPLAIN) </summary>
