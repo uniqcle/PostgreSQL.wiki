@@ -6,21 +6,23 @@
 
 * Установка на сервер, Docker
 * Подключение
-*  2.1 [**Создание БД и таблиц**](https://github.com/uniqcle/PostgreSQL/wiki/Создание-таблицы),
+*  1.1 [**Создание БД и таблиц**](https://github.com/uniqcle/PostgreSQL/wiki/Создание-таблицы),
 
 </details>
 
 <details open>
-<summary> 2.2 CRUD операции</summary>
+<summary> 1.2 CRUD операции</summary>
 
-* [```INSERT INTO```](https://github.com/uniqcle/PostgreSQL/wiki/Добавление-записей)
-
+* Вставка [```INSERT INTO```](https://github.com/uniqcle/PostgreSQL/wiki/Добавление-записей)
+* Выборка [```SELECT```], алиасы, вычисляемые столбцы, 
+* Обновление 
+* Удаление
 
 </details>
 
 
-<details open>
-<summary> 2.3. Типы данных </summary>
+<details>
+<summary> 1.3. Типы данных </summary>
 
 * Числовые: INT, NUMERIC(10,2), SERIAL
 
