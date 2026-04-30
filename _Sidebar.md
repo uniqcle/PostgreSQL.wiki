@@ -9,6 +9,6 @@
 </details>
 
 <details open> 
-<summary> SELECT </summary> 
+<summary> Выборка данных </summary> 
 
 </details>
