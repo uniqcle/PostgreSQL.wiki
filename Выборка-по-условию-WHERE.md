@@ -35,3 +35,16 @@ WHERE (role = 'admin' OR role = 'manager') AND active = true
 WHERE city IN ('Москва', 'Санкт-Петербург', 'Казань')
 WHERE category_id NOT IN (SELECT id FROM deprecated_categories)
 ```
+
+**3️⃣ BETWEEN (включительно!)**
+
+```js
+WHERE price BETWEEN 100 AND 500  -- эквивалент: price >= 100 AND price <= 500
+WHERE created_at BETWEEN '2024-01-01' AND '2024-01-31 23:59:59'
+```
+
+💡 Для дат лучше использовать полуинтервал:
+
+```js
+WHERE created_at >= '2024-01-01' AND created_at < '2024-02-01' // (избегает проблем с часовыми поясами и 23:59:59).
+```
