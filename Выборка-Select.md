@@ -36,3 +36,21 @@ SELECT * FROM book;
 
 // Выборка отдельных столбцов
 SELECT title, amount FROM book;
+
+// Простая выборка: фильтр + сортировка + лимит
+SELECT title, author, price
+FROM books
+WHERE price >= 500 AND amount > 0
+ORDER BY price DESC
+LIMIT 5;
+
+// Группировка + подсчёт статистики + фильтр групп
+SELECT author,
+       COUNT(*) AS books_count,
+       ROUND(AVG(price), 2) AS avg_price,
+       SUM(amount) AS total_stock
+FROM books
+GROUP BY author
+HAVING SUM(amount) > 15
+ORDER BY avg_price DESC;
+```
