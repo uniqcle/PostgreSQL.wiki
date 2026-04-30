@@ -18,3 +18,20 @@ WHERE status = 'active' AND created_at > NOW() - INTERVAL '30 days'
 WHERE role = 'admin' OR role = 'manager'
 WHERE NOT (age < 18 OR country = 'RU')
 ```
+
+**Приоритет**: ```NOT``` → ```AND``` → ```OR```. Всегда используйте скобки для явного порядка:
+
+```js
+-- ❌ Может отфильтровать не то, что ожидаете
+WHERE role = 'admin' OR role = 'manager' AND active = true
+
+-- ✅ Явно
+WHERE (role = 'admin' OR role = 'manager') AND active = true
+```
+
+**2️⃣ ```IN``` и ```NOT IN```**
+
+```js
+WHERE city IN ('Москва', 'Санкт-Петербург', 'Казань')
+WHERE category_id NOT IN (SELECT id FROM deprecated_categories)
+```
