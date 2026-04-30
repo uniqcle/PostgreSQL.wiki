@@ -14,7 +14,7 @@
 <summary> 1.2 CRUD операции</summary>
 
 * Вставка [```INSERT INTO```](https://github.com/uniqcle/PostgreSQL/wiki/Добавление-записей)
-* Выборка [```SELECT```](https://github.com/uniqcle/PostgreSQL/wiki/Выборка-Select), алиасы, [вычисляемые столбцы](https://github.com/uniqcle/PostgreSQL/wiki/Вычисляемые-столбцы) 
+* Выборка [```SELECT```](https://github.com/uniqcle/PostgreSQL/wiki/Выборка-Select), [алиасы](https://github.com/uniqcle/PostgreSQL/wiki/Алиас), [вычисляемые столбцы](https://github.com/uniqcle/PostgreSQL/wiki/Вычисляемые-столбцы) 
 * Обновление 
 * Удаление
 
