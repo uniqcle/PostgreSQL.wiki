@@ -29,11 +29,15 @@ WHERE role = 'admin' OR role = 'manager' AND active = true
 WHERE (role = 'admin' OR role = 'manager') AND active = true
 ```
 
-**2️⃣ ```IN``` и ```NOT IN```**
+**2️⃣ ```IN``` и ```NOT IN```** или ```WHERE ... IN (VALUES ...)```
 
 ```js
 WHERE city IN ('Москва', 'Санкт-Петербург', 'Казань')
 WHERE category_id NOT IN (SELECT id FROM deprecated_categories)
+```
+```js
+WHERE id IN (VALUES (1), (2), (3), (10))
+WHERE amount IN (2, 3, 5, 7)
 ```
 
 **3️⃣ BETWEEN (включительно!)**
