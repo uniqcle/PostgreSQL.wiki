@@ -17,6 +17,7 @@
 * **Выборка** 
   * [```SELECT```](https://github.com/uniqcle/PostgreSQL/wiki/Выборка-Select), [алиасы](https://github.com/uniqcle/PostgreSQL/wiki/Алиас), [вычисляемые столбцы](https://github.com/uniqcle/PostgreSQL/wiki/Вычисляемые-столбцы)
   * [```WHERE```](https://github.com/uniqcle/PostgreSQL/wiki/Выборка-по-условию-WHERE)
+  * [```ORDER BY```](https://github.com/uniqcle/PostgreSQL/wiki/Выборка-данных-с-сортировкой-ORDER-BY)
 * **Обновление** 
 * **Удаление**
 
